@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "search.h": "c",
+        "table.h": "c",
+        "searchimg.h": "c",
+        "ui.h": "c",
+        "cstdlib": "c",
+        "stdio.h": "c",
+        "ui_photodraw.h": "c",
+        "ui_musicpanelscreen.h": "c",
+        "snake.h": "c",
+        "lvgl.h": "c",
+        "ui_helpers.h": "c",
+        "ui_gamedarw.h": "c",
+        "stat.h": "c",
+        "pthread.h": "c"
+    }
+}
